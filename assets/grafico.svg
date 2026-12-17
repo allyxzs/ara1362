@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="sans-serif">
+<rect width="800" height="420" fill="#07170d"/>
+<text x="40" y="48" font-size="26" fill="#f0fdf4">ARA 1362 — records per decade</text>
+<text x="40" y="104" font-size="16" fill="#bbf7d0">1960s</text>
+<rect x="40" y="112" width="346" height="22" rx="11" fill="#22c55e"/>
+<text x="398" y="129" font-size="16" fill="#f0fdf4">2</text>
+<text x="40" y="166" font-size="16" fill="#bbf7d0">1970s</text>
+<rect x="40" y="174" width="520" height="22" rx="11" fill="#a3e635"/>
+<text x="572" y="191" font-size="16" fill="#f0fdf4">3</text>
+<text x="40" y="228" font-size="16" fill="#bbf7d0">1980s</text>
+<rect x="40" y="236" width="173" height="22" rx="11" fill="#22c55e"/>
+<text x="225" y="253" font-size="16" fill="#f0fdf4">1</text>
+</svg>
