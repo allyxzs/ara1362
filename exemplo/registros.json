@@ -1,0 +1,81 @@
+[
+  {
+    "id": "RC-001",
+    "title": "Tacacá dockside card",
+    "region": "North",
+    "year": 1974,
+    "source": "Belém market notebook",
+    "ingredients": [
+      "tucupi",
+      "jambu",
+      "shrimp"
+    ],
+    "preservation": "digitized card",
+    "notes": "Served in cuia bowl."
+  },
+  {
+    "id": "RC-002",
+    "title": "Acarajé vendor ledger",
+    "region": "Northeast",
+    "year": 1963,
+    "source": "Salvador street vendors",
+    "ingredients": [
+      "black-eyed peas",
+      "dendê oil"
+    ],
+    "preservation": "oral history transcript",
+    "notes": ""
+  },
+  {
+    "id": "RC-003",
+    "title": "Barreado clay-pot note",
+    "region": "South",
+    "year": 1968,
+    "source": "Paraná coast families",
+    "ingredients": [
+      "beef",
+      "cassava flour"
+    ],
+    "preservation": "photographed note",
+    "notes": "Sealed pot, slow fire."
+  },
+  {
+    "id": "RC-004",
+    "title": "Pequi harvest diary",
+    "region": "Central-West",
+    "year": 1985,
+    "source": "Goiás harvest diaries",
+    "ingredients": [
+      "pequi",
+      "rice"
+    ],
+    "preservation": "",
+    "notes": ""
+  },
+  {
+    "id": "RC-005",
+    "title": "Moqueca capixaba card",
+    "region": "Southeast",
+    "year": 1979,
+    "source": "Vitória fishing families",
+    "ingredients": [
+      "fish",
+      "tomato",
+      "coriander"
+    ],
+    "preservation": "digitized card",
+    "notes": "Black clay pot, no dendê."
+  },
+  {
+    "id": "RC-005",
+    "title": "Moqueca duplicate scan",
+    "region": "Southeast",
+    "year": 1979,
+    "source": "Vitória fishing families",
+    "ingredients": [
+      "fish"
+    ],
+    "preservation": "duplicate scan",
+    "notes": "Same card scanned twice."
+  }
+]
